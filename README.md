@@ -1,6 +1,6 @@
 # 🏫 TCET ERP — College Management System
 
-A highly polished, responsive, and role-based College Enterprise Resource Planning (ERP) platform designed for Thakur College of Engineering & Technology (TCET). Built using a modern stack featuring **Flask** for the backend, **Supabase** for database operations and user management, and a premium **Dark Glassmorphism UI** styled with pure CSS.
+A highly polished, responsive, and role-based College Enterprise Resource Planning (ERP) platform designed for Thakur College of Engineering & Technology (TCET). Built using a modern stack featuring **Flask** for the backend, **Supabase** for database operations and user management, and a premium **Dark Glassmorphism UI** styled with pure CSS. 
 
 > 👥 **Team Project**
 > This project was developed as a collaborative team effort by **Prince Jha** & **Sachin Jha**.
