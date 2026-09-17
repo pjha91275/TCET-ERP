@@ -7,7 +7,7 @@ A highly polished, responsive, and role-based College Enterprise Resource Planni
 
 ---
 
-## 📸 User Interface & Styling
+## 📸 User Interface & Styling 
 
 The platform is designed with a premium, state-of-the-art **Dark Glassmorphism** design language.
 - **Theme:** Translucent panels (`backdrop-filter: blur()`), vibrant neon glowing orbs in the background, and smooth hover animations.
